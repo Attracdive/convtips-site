@@ -1,0 +1,54 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>사진 용량 줄이기 무료 압축기｜100KB·200KB·500KB로 바로 줄이기 · ConvTips</title><meta name="description" content="설치나 가입 없이 이 페이지에서 사진 용량을 무료로 줄일 수 있습니다. JPG·PNG·WebP 사진을 선택하고 목표 용량을 고르면 압축된 JPG를 바로 내려받을 수 있습니다."><meta name="google-adsense-account" content="ca-pub-6436754069344680"><link rel="canonical" href="https://convtips.com/entry/photo-compress/"><meta name="theme-color" content="#202124"><link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="icon" type="image/svg+xml" sizes="any" href="/images/logo.svg?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="/fonts/font.css"><link rel="stylesheet" href="/styles/site.css"><script defer src="/ui.js"></script></head><body><div id="progress"></div><header><div class="wrap"><a class="logo" href="/">ConvTips<i>.</i></a><nav><a href="/" class="">홈</a><a href="/#list">전체 글</a><a href="/#saved"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg>저장한 글</a></nav><button id="search" aria-label="검색"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>검색</span><kbd>/</kbd></button></div></header><main class="wrap"><div class="columns detail"><aside><h2>이 글의 목차</h2><a href="#s0">1. 휴대폰과 PC에서 사진 용량 줄이는 법</a><a href="#s1">2. JPG 용량 줄이기 실험, 품질 85와 75의 차이</a><a href="#s2">3. 같은 가로 폭인데 왜 용량이 다를까?</a><a href="#s3">4. 용량은 맞는데 글자가 흐리다면</a></aside><article><a href="/#list">← 전체 글</a><h1>사진 용량 줄이기 무료 압축기｜100KB·200KB·500KB로 바로 줄이기</h1><div class="line"><strong>이미지</strong><small><time>2026. 12. 15</time> · <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg> 4분 읽기</small><button class="save" data-id="photo-compress" aria-label="글 저장" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button></div><a class="jump-tool" href="#compress">무료 사진 압축기 바로 실행 ↓</a><details><summary>이 글의 목차</summary><a href="#s0">1. 휴대폰과 PC에서 사진 용량 줄이는 법</a><a href="#s1">2. JPG 용량 줄이기 실험, 품질 85와 75의 차이</a><a href="#s2">3. 같은 가로 폭인데 왜 용량이 다를까?</a><a href="#s3">4. 용량은 맞는데 글자가 흐리다면</a></details><img class="cover" src="/images/image.webp" alt=""><p>설치나 가입 없이 이 페이지에서 사진 용량을 무료로 줄일 수 있습니다. JPG·PNG·WebP 사진을 선택하고 목표 용량을 고르면 압축된 JPG를 바로 내려받을 수 있습니다.</p>
+<p>첨부 제한이 200KB라면 사진 크기부터 줄일 필요는 없습니다. 위 호수 사진은 가로 1,300픽셀을 그대로 두고 JPG 품질을 85로 저장했을 때 245KB, 75로 저장했을 때 180KB였습니다. 이 경우엔 <strong>품질 75만으로도 200KB 제한을 통과합니다.</strong></p>
+<h2 id="s0">휴대폰과 PC에서 사진 용량 줄이는 법</h2>
+<p>휴대폰에서는 ‘사진 선택’을 눌러 앨범에서 한 장을 고르세요. PC에서는 파일을 점선 안으로 끌어놓아도 됩니다. ‘목표 용량’에서 제출 기준을 고르고 결과를 확인한 다음 ‘JPG 다운로드’를 누르세요. 사진은 이 브라우저에서만 처리합니다. 원본은 그대로 두고 새 JPG 파일을 만듭니다.</p>
+<section class="compress" id="compress">
+<div class="toolhead"><b>JPG 압축기</b><button type="button" id="demo">예시 사진으로 해보기 ↗</button></div>
+<label id="drop"><input type="file" accept="image/jpeg,image/png,image/webp" id="photo"><b>사진 선택 또는 끌어놓기</b><span>JPG · PNG · WebP 한 장</span></label>
+<div class="settings"><label>목표 용량<select id="limit"><option value="0">직접 조절</option><option value="100000">100KB 이하</option><option selected value="200000">200KB 이하</option><option value="500000">500KB 이하</option><option value="1000000">1MB 이하</option></select></label><label>최대 가로 폭 (px)<input id="width" type="number" min="1" max="8192" placeholder="원본 유지"></label></div>
+<label id="manual" hidden>JPG 품질 <output id="level">85</output><input type="range" id="quality" min="10" max="100" value="85"></label>
+<div id="pair" hidden><figure><img alt="원본 사진"><figcaption></figcaption></figure><figure><img alt="결과 사진"><figcaption></figcaption></figure></div>
+<div id="result" role="status">사진을 고르면 자동으로 압축합니다.</div>
+<a id="download" hidden download>JPG 다운로드 ↓</a>
+<noscript>압축 기능을 사용하려면 자바스크립트를 켜주세요.</noscript></section>
+<script src="/compress.js" defer></script><p>예시 사진으로 200KB를 선택하니 품질 78에서 194KB로 저장됐습니다. 직접 75까지 내리지 않아도 제한을 맞출 수 있었습니다.</p>
+<p>이미지 용량은 KB로, 사진 크기는 픽셀(px)로 확인하세요. 원본의 가로 폭을 유지하려면 ‘직접 조절’을 선택하고 ‘최대 가로 폭’을 비운 채 품질만 바꿔 보세요. 자동 모드는 품질을 내려도 목표 용량에 맞지 않으면 가로와 세로를 함께 줄입니다. 저장 전에 결과의 픽셀 수를 확인하세요.</p>
+<h2 id="s1">JPG 용량 줄이기 실험, 품질 85와 75의 차이</h2>
+<p>아래는 호숫가의 오두막을 같은 위치에서 확대해 보여주는 사진입니다. <strong>지붕 끝과 뒤쪽 나무가 맞닿는 선</strong>을 살펴보세요. 작은 화면에서 차이가 잘 안 보인다면 사진을 눌러 전체 파일을 열 수 있습니다.</p>
+<div class="crops"><a href="/images/lake-85.jpg"><span><img loading="lazy" src="/images/lake-85.jpg" alt="품질 85로 저장한 호숫가 오두막"></span>품질 85 · 245KB ↗</a><a href="/images/lake-75.jpg"><span><img loading="lazy" src="/images/lake-75.jpg" alt="품질 75로 저장한 같은 오두막"></span>품질 75 · 180KB ↗</a></div><p>품질 85에서 75로 바꾸면 이 사진은 약 65KB 더 작아집니다. 그렇다고 숫자 75가 원래 화질의 75%를 보존한다는 뜻은 아닙니다. 같은 설정에서도 사진에 따라 결과가 달라집니다.</p>
+<h2 id="s2">같은 가로 폭인데 왜 용량이 다를까?</h2>
+<div class="sheet" role="region" tabindex="0" aria-label="비교표"><table>
+<thead>
+<tr>
+<th>사진</th>
+<th align="right">기준 JPG</th>
+<th align="right">품질 85</th>
+<th align="right">품질 75</th>
+</tr>
+</thead>
+<tbody><tr>
+<td data-label="사진">산과 호수</td>
+<td align="right" data-label="기준 JPG">394KB</td>
+<td align="right" data-label="품질 85">245KB</td>
+<td align="right" data-label="품질 75">180KB</td>
+</tr>
+<tr>
+<td data-label="사진">벽 앞 노트북</td>
+<td align="right" data-label="기준 JPG">139KB</td>
+<td align="right" data-label="품질 85">76KB</td>
+<td align="right" data-label="품질 75">57KB</td>
+</tr>
+<tr>
+<td data-label="사진">차트가 있는 화면</td>
+<td align="right" data-label="기준 JPG">213KB</td>
+<td align="right" data-label="품질 85">120KB</td>
+<td align="right" data-label="품질 75">90KB</td>
+</tr>
+</tbody></table></div>
+<p>호수 사진과 벽 앞 노트북 사진은 둘 다 1,300 × 867픽셀입니다. 하지만 품질 85에서 호수 쪽이 약 3.2배 큽니다. 나뭇잎이나 물결처럼 세밀한 무늬가 많으면 단색 벽처럼 비슷한 색이 이어지는 부분보다 기록할 정보가 많기 때문입니다.</p>
+<p><strong>측정 방법</strong>　이 사이트의 WebP 사진 세 장을 Chromium 149에서 품질 95의 기준 JPG로 만들었습니다. 각 기준 파일을 다시 열어 85와 75로 따로 저장했습니다. 차트 사진은 1,300 × 926픽셀입니다. 표는 1KB를 1,000바이트로 계산해 반올림했습니다. 브라우저와 원본에 따라 수치는 달라집니다.</p>
+<h2 id="s3">용량은 맞는데 글자가 흐리다면</h2>
+<p>영수증이나 화면 캡처라면 작은 숫자와 한글의 획을 원본 크기로 확인하세요. 흐려졌다면 압축본을 다시 저장하지 말고 원본으로 돌아가세요. 필요 없는 여백부터 잘라 낸 뒤 품질을 높이면 같은 용량 안에서 글씨를 더 선명하게 남길 수 있습니다.</p>
+<p>투명 로고는 이 도구로 저장하면 배경이 흰색으로 바뀝니다. 투명도가 필요하다면 <a href="/entry/photo-resize/">사진 크기 변경 도구</a>에서 PNG를 선택하세요.</p>
+<p><a href="#s0">위로 돌아가 사진 압축하기</a></p>
+<section><h2>이어서 읽기</h2><div class="row" data-cat="이미지"><a href="/entry/jpg-pdf/"><div class="thumb excel"><img loading="lazy" src="/images/excel-sm.webp" alt=""></div><div><strong>이미지</strong><h3>JPG PDF 변환 무료 도구｜사진 여러 장을 PDF 한 파일로 만들기</h3><small><time>2026. 12. 15</time> · <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg> 2분 읽기</small></div></a><button class="save" data-id="jpg-pdf" aria-label="글 저장" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button></div><div class="row" data-cat="이미지"><a href="/entry/photo-join/"><div class="thumb folder"><img loading="lazy" src="/images/folder-sm.webp" alt=""></div><div><strong>이미지</strong><h3>사진 두 장 합치기｜가로로 나란히 또는 세로로 길게 저장하기</h3><small><time>2026. 12. 15</time> · <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg> 2분 읽기</small></div></a><button class="save" data-id="photo-join" aria-label="글 저장" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4Z"/></svg></button></div></section></article></div></main><footer class="wrap">© 2026 ConvTips <a href="#">맨 위로 ↑</a></footer><dialog><form method="dialog"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="글 제목 또는 카테고리 검색" aria-label="검색어"><button aria-label="닫기"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></form><a href="/entry/photo-compress/"><strong>이미지</strong> 사진 용량 줄이기 무료 압축기｜100KB·200KB·500KB로 바로 줄이기</a><a href="/entry/jpg-pdf/"><strong>이미지</strong> JPG PDF 변환 무료 도구｜사진 여러 장을 PDF 한 파일로 만들기</a><a href="/entry/photo-join/"><strong>이미지</strong> 사진 두 장 합치기｜가로로 나란히 또는 세로로 길게 저장하기</a><a href="/entry/photo-resize/"><strong>이미지</strong> 사진 크기 줄이기｜가로 픽셀을 입력해 비율 그대로 변경하기</a><a href="/entry/pixel-cm/"><strong>이미지</strong> 픽셀 센치 변환 무료 계산기｜사진 인화 크기와 잘리는 부분 미리 보기</a><p hidden>일치하는 글이 없습니다.</p></dialog></body></html>
